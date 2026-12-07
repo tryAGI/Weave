@@ -571,6 +571,14 @@ namespace Weave
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.UsageMetricSpecMetric), TypeInfoPropertyName = "UsageMetricSpecMetric2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Weave.AnyOf<string, int?>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AnyOf<string, int?>), TypeInfoPropertyName = "AnyOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansExistsAgentsSpansExistsPostResponse2>), TypeInfoPropertyName = "AnyOfHTTPValidationErrorGenaiSpansExistsAgentsSpansExistsPostResponse22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.GenaiSpansExistsAgentsSpansExistsPostResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansQueryAgentsSpansQueryPostResponse2>), TypeInfoPropertyName = "AnyOfHTTPValidationErrorGenaiSpansQueryAgentsSpansQueryPostResponse22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.GenaiSpansQueryAgentsSpansQueryPostResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansStatsAgentsSpansStatsPostResponse2>), TypeInfoPropertyName = "AnyOfHTTPValidationErrorGenaiSpansStatsAgentsSpansStatsPostResponse22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.GenaiSpansStatsAgentsSpansStatsPostResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiCustomAttrsSchemaAgentsSpansCustomAttrsSchemaPostResponse2>), TypeInfoPropertyName = "AnyOfHTTPValidationErrorGenaiCustomAttrsSchemaAgentsSpansCustomAttrsSchemaPostResponse22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.GenaiCustomAttrsSchemaAgentsSpansCustomAttrsSchemaPostResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Weave.ModelsDevProvider>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Weave.ProjectsInfoRes>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentChatAgentStartStatus?), TypeInfoPropertyName = "NullableAgentChatAgentStartStatus2")]
@@ -655,6 +663,10 @@ namespace Weave
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.TraceStatus?), TypeInfoPropertyName = "NullableTraceStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.UsageMetricSpecMetric?), TypeInfoPropertyName = "NullableUsageMetricSpecMetric2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AnyOf<string, int?>?), TypeInfoPropertyName = "NullableAnyOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansExistsAgentsSpansExistsPostResponse2>?), TypeInfoPropertyName = "NullableAnyOfHTTPValidationErrorGenaiSpansExistsAgentsSpansExistsPostResponse22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansQueryAgentsSpansQueryPostResponse2>?), TypeInfoPropertyName = "NullableAnyOfHTTPValidationErrorGenaiSpansQueryAgentsSpansQueryPostResponse22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansStatsAgentsSpansStatsPostResponse2>?), TypeInfoPropertyName = "NullableAnyOfHTTPValidationErrorGenaiSpansStatsAgentsSpansStatsPostResponse22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiCustomAttrsSchemaAgentsSpansCustomAttrsSchemaPostResponse2>?), TypeInfoPropertyName = "NullableAnyOfHTTPValidationErrorGenaiCustomAttrsSchemaAgentsSpansCustomAttrsSchemaPostResponse22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Weave.AgentChatFeedback>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Weave.AgentSortBy>))]
@@ -821,6 +833,10 @@ namespace Weave
             options.Converters.Add(new global::Weave.JsonConverters.AnyOfJsonConverter<global::Weave.LiteralOperation, global::Weave.GetFieldOperator, global::Weave.ConvertOperation, global::Weave.SizeOperation, global::Weave.AndOperation, global::Weave.OrOperation, global::Weave.NotOperation, global::Weave.EqOperation, global::Weave.GtOperation, global::Weave.LtOperation, global::Weave.GteOperation, global::Weave.LteOperation, global::Weave.InOperation, global::Weave.ContainsOperation>());
             options.Converters.Add(new global::Weave.JsonConverters.AnyOfJsonConverter<global::Weave.TableAppendSpec, global::Weave.TablePopSpec, global::Weave.TableInsertSpec>());
             options.Converters.Add(new global::Weave.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Weave.JsonConverters.AnyOfJsonConverter<global::Weave.HTTPValidationError, global::Weave.GenaiSpansExistsAgentsSpansExistsPostResponse2>());
+            options.Converters.Add(new global::Weave.JsonConverters.AnyOfJsonConverter<global::Weave.HTTPValidationError, global::Weave.GenaiSpansQueryAgentsSpansQueryPostResponse2>());
+            options.Converters.Add(new global::Weave.JsonConverters.AnyOfJsonConverter<global::Weave.HTTPValidationError, global::Weave.GenaiSpansStatsAgentsSpansStatsPostResponse2>());
+            options.Converters.Add(new global::Weave.JsonConverters.AnyOfJsonConverter<global::Weave.HTTPValidationError, global::Weave.GenaiCustomAttrsSchemaAgentsSpansCustomAttrsSchemaPostResponse2>());
             options.Converters.Add(new global::Weave.JsonConverters.UnixTimestampJsonConverter());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
         }

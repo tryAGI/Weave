@@ -2146,11 +2146,43 @@ namespace Weave
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Weave.ModelsDevProvider>? Type527 { get; set; }
+        public global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansExistsAgentsSpansExistsPostResponse2>? Type527 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Weave.ProjectsInfoRes>? Type528 { get; set; }
+        public global::Weave.GenaiSpansExistsAgentsSpansExistsPostResponse2? Type528 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansQueryAgentsSpansQueryPostResponse2>? Type529 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Weave.GenaiSpansQueryAgentsSpansQueryPostResponse2? Type530 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansStatsAgentsSpansStatsPostResponse2>? Type531 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Weave.GenaiSpansStatsAgentsSpansStatsPostResponse2? Type532 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiCustomAttrsSchemaAgentsSpansCustomAttrsSchemaPostResponse2>? Type533 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Weave.GenaiCustomAttrsSchemaAgentsSpansCustomAttrsSchemaPostResponse2? Type534 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.Dictionary<string, global::Weave.ModelsDevProvider>? Type535 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Weave.ProjectsInfoRes>? Type536 { get; set; }
 
         /// <summary>
         ///

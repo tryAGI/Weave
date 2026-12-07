@@ -337,24 +337,24 @@ namespace Weave
                                 retryReason: global::System.String.Empty,
                                 cancellationToken: __effectiveCancellationToken)).ConfigureAwait(false);
                 }
-                            // Validation Error
+                            // Invalid request or unresolvable span filter field
                             if ((int)__response.StatusCode == 422)
                             {
                                 string? __content_422 = null;
                                 global::System.Exception? __exception_422 = null;
-                                global::Weave.HTTPValidationError? __value_422 = null;
+                                global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansStatsAgentsSpansStatsPostResponse2>? __value_422 = null;
                                 try
                                 {
                                     if (__effectiveReadResponseAsString)
                                     {
                                         __content_422 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
-                                        __value_422 = __content_422 is not { Length: > 0 } ? null : global::Weave.HTTPValidationError.FromJson(__content_422, JsonSerializerContext);
+                                        __value_422 = __content_422 is not { Length: > 0 } ? null : global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansStatsAgentsSpansStatsPostResponse2>.FromJson(__content_422, JsonSerializerContext);
                                     }
                                     else
                                     {
                                         __content_422 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
 
-                                        __value_422 = __content_422 is not { Length: > 0 } ? null : global::Weave.HTTPValidationError.FromJson(__content_422, JsonSerializerContext);
+                                        __value_422 = __content_422 is not { Length: > 0 } ? null : global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansStatsAgentsSpansStatsPostResponse2>.FromJson(__content_422, JsonSerializerContext);
                                     }
                                 }
                                 catch (global::System.Exception __ex)
@@ -363,7 +363,7 @@ namespace Weave
                                 }
 
 
-                                throw global::Weave.ApiException<global::Weave.HTTPValidationError>.Create(
+                                throw global::Weave.ApiException<global::Weave.AnyOf<global::Weave.HTTPValidationError, global::Weave.GenaiSpansStatsAgentsSpansStatsPostResponse2>?>.Create(
                                     statusCode: __response.StatusCode,
                                     message: __content_422 is { Length: > 0 } ? __content_422 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_422,

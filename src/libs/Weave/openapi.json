@@ -187,11 +187,26 @@
             }
           },
           "422": {
-            "description": "Validation Error",
+            "description": "Invalid request or unresolvable span filter field",
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    },
+                    {
+                      "properties": {
+                        "reason": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object",
+                      "required": [
+                        "reason"
+                      ]
+                    }
+                  ]
                 }
               }
             }
@@ -229,11 +244,26 @@
             }
           },
           "422": {
-            "description": "Validation Error",
+            "description": "Invalid request or unresolvable span filter field",
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    },
+                    {
+                      "properties": {
+                        "reason": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object",
+                      "required": [
+                        "reason"
+                      ]
+                    }
+                  ]
                 }
               }
             }
@@ -271,11 +301,26 @@
             }
           },
           "422": {
-            "description": "Validation Error",
+            "description": "Invalid request or unresolvable span filter field",
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    },
+                    {
+                      "properties": {
+                        "reason": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object",
+                      "required": [
+                        "reason"
+                      ]
+                    }
+                  ]
                 }
               }
             }
@@ -313,11 +358,26 @@
             }
           },
           "422": {
-            "description": "Validation Error",
+            "description": "Invalid request or unresolvable span filter field",
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    },
+                    {
+                      "properties": {
+                        "reason": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object",
+                      "required": [
+                        "reason"
+                      ]
+                    }
+                  ]
                 }
               }
             }
