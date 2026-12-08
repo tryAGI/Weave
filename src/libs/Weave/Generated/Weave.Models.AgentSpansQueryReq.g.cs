@@ -67,7 +67,13 @@ namespace Weave
         public bool? IncludeCosts { get; set; }
 
         /// <summary>
-        ///
+        /// Default Value: true
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("include_message_previews")]
+        public bool? IncludeMessagePreviews { get; set; }
+
+        /// <summary>
+        /// Without `group_by`, sorts span rows by a span column such as `started_at`, `ended_at` or `input_tokens`; the default is `started_at` descending. With `group_by`, sorts groups by a group key alias, a measure alias, or an aggregate: `last_seen`, `first_seen`, `span_count`, `invocation_count`, `conversation_count`, `error_count`, `total_duration_ms` or a `total_*_tokens` sum; the default is the first measure, else `last_seen` descending. Span columns such as `started_at` are rejected for grouped queries.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("sort_by")]
         public global::System.Collections.Generic.IList<global::Weave.AgentSortBy>? SortBy { get; set; }
@@ -136,7 +142,12 @@ namespace Weave
         /// <param name="includeCosts">
         /// Default Value: false
         /// </param>
-        /// <param name="sortBy"></param>
+        /// <param name="includeMessagePreviews">
+        /// Default Value: true
+        /// </param>
+        /// <param name="sortBy">
+        /// Without `group_by`, sorts span rows by a span column such as `started_at`, `ended_at` or `input_tokens`; the default is `started_at` descending. With `group_by`, sorts groups by a group key alias, a measure alias, or an aggregate: `last_seen`, `first_seen`, `span_count`, `invocation_count`, `conversation_count`, `error_count`, `total_duration_ms` or a `total_*_tokens` sum; the default is the first measure, else `last_seen` descending. Span columns such as `started_at` are rejected for grouped queries.
+        /// </param>
         /// <param name="limit">
         /// Default Value: 100
         /// </param>
@@ -161,6 +172,7 @@ namespace Weave
             global::System.Collections.Generic.IList<global::Weave.AgentSpanValueRef>? customAttrColumns,
             bool? includeDetails,
             bool? includeCosts,
+            bool? includeMessagePreviews,
             global::System.Collections.Generic.IList<global::Weave.AgentSortBy>? sortBy,
             int? limit,
             int? offset,
@@ -179,6 +191,7 @@ namespace Weave
             this.CustomAttrColumns = customAttrColumns;
             this.IncludeDetails = includeDetails;
             this.IncludeCosts = includeCosts;
+            this.IncludeMessagePreviews = includeMessagePreviews;
             this.SortBy = sortBy;
             this.Limit = limit;
             this.Offset = offset;
