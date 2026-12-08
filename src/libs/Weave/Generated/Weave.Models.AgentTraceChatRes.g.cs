@@ -19,6 +19,12 @@ namespace Weave
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("root_span_id")]
+        public string? RootSpanId { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("root_span_name")]
         public string? RootSpanName { get; set; }
 
@@ -156,6 +162,7 @@ namespace Weave
         /// Default Value: 0
         /// </param>
         /// <param name="messages"></param>
+        /// <param name="rootSpanId"></param>
         /// <param name="rootSpanName"></param>
         /// <param name="rootOperationName"></param>
         /// <param name="agentName"></param>
@@ -181,6 +188,7 @@ namespace Weave
             int totalCacheCreationInputTokens,
             int totalCacheReadInputTokens,
             global::System.Collections.Generic.IList<global::Weave.AgentChatMessage> messages,
+            string? rootSpanId,
             string? rootSpanName,
             string? rootOperationName,
             string? agentName,
@@ -195,6 +203,7 @@ namespace Weave
             global::System.Collections.Generic.IList<global::Weave.AgentChatFeedback>? feedback)
         {
             this.TraceId = traceId ?? throw new global::System.ArgumentNullException(nameof(traceId));
+            this.RootSpanId = rootSpanId;
             this.RootSpanName = rootSpanName;
             this.RootOperationName = rootOperationName;
             this.AgentName = agentName;

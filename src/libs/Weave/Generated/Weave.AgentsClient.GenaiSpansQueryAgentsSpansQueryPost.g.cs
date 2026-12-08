@@ -487,7 +487,12 @@ namespace Weave
         /// <param name="includeCosts">
         /// Default Value: false
         /// </param>
-        /// <param name="sortBy"></param>
+        /// <param name="includeMessagePreviews">
+        /// Default Value: true
+        /// </param>
+        /// <param name="sortBy">
+        /// Without `group_by`, sorts span rows by a span column such as `started_at`, `ended_at` or `input_tokens`; the default is `started_at` descending. With `group_by`, sorts groups by a group key alias, a measure alias, or an aggregate: `last_seen`, `first_seen`, `span_count`, `invocation_count`, `conversation_count`, `error_count`, `total_duration_ms` or a `total_*_tokens` sum; the default is the first measure, else `last_seen` descending. Span columns such as `started_at` are rejected for grouped queries.
+        /// </param>
         /// <param name="limit">
         /// Default Value: 100
         /// </param>
@@ -512,6 +517,7 @@ namespace Weave
             global::System.Collections.Generic.IList<global::Weave.AgentSpanValueRef>? customAttrColumns = default,
             bool? includeDetails = default,
             bool? includeCosts = default,
+            bool? includeMessagePreviews = default,
             global::System.Collections.Generic.IList<global::Weave.AgentSortBy>? sortBy = default,
             int? limit = default,
             int? offset = default,
@@ -534,6 +540,7 @@ namespace Weave
                 CustomAttrColumns = customAttrColumns,
                 IncludeDetails = includeDetails,
                 IncludeCosts = includeCosts,
+                IncludeMessagePreviews = includeMessagePreviews,
                 SortBy = sortBy,
                 Limit = limit,
                 Offset = offset,
