@@ -7955,13 +7955,23 @@
             "type": "array",
             "minItems": 1,
             "title": "Tag Ids",
-            "description": "Include conversations with a live assignment of any listed tag."
+            "description": "Match live assignments of any listed tag."
           },
           "exclude": {
             "type": "boolean",
             "title": "Exclude",
-            "description": "Drop conversations with a live assignment of any listed tag.",
+            "description": "Exclude matches instead of including them.",
             "default": false
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "any_trace_in_conversation",
+              "trace"
+            ],
+            "title": "Scope",
+            "description": "Match tags on any trace in the conversation or on the queried trace.",
+            "default": "any_trace_in_conversation"
           }
         },
         "additionalProperties": false,
@@ -7970,7 +7980,7 @@
           "tag_ids"
         ],
         "title": "AgentConversationTagFilter",
-        "description": "Filter conversations by live tag assignments."
+        "description": "Filter by live tag assignments on a conversation or trace."
       },
       "AgentCustomAttrSchemaItem": {
         "properties": {
@@ -10704,6 +10714,16 @@
             },
             "type": "array",
             "title": "Insight Filters"
+          },
+          "insight_filter_scope": {
+            "type": "string",
+            "enum": [
+              "any_trace_in_conversation",
+              "trace"
+            ],
+            "title": "Insight Filter Scope",
+            "description": "Match each Insights filter on any trace in the conversation or all filters on the queried trace. At trace scope, failures match the turns they are attributed to.",
+            "default": "any_trace_in_conversation"
           },
           "tag_filter": {
             "anyOf": [
