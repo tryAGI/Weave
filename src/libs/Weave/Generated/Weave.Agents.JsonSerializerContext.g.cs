@@ -70,6 +70,7 @@ namespace Weave
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentConversationTagFilter))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::System.Guid>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentConversationTagFilterScope), TypeInfoPropertyName = "AgentConversationTagFilterScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentCustomAttrSchemaItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentCustomAttrSchemaItemSource), TypeInfoPropertyName = "AgentCustomAttrSchemaItemSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentCustomAttrSchemaItemValueType), TypeInfoPropertyName = "AgentCustomAttrSchemaItemValueType2")]
@@ -150,6 +151,7 @@ namespace Weave
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Weave.AgentSpanMeasureSpec>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Weave.AgentSpanGroupDistributionSpec>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Weave.AgentSpanValueRef>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentSpansQueryReqInsightFilterScope), TypeInfoPropertyName = "AgentSpansQueryReqInsightFilterScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentSpansQueryRes))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Weave.AgentSpanSchema>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Weave.AgentSpanGroupRow>))]
@@ -211,6 +213,7 @@ namespace Weave
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentConversationSpanStatus?), TypeInfoPropertyName = "NullableAgentConversationSpanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentConversationSpanFeedbackFeedbackType?), TypeInfoPropertyName = "NullableAgentConversationSpanFeedbackFeedbackType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentConversationTagFilterScope?), TypeInfoPropertyName = "NullableAgentConversationTagFilterScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentCustomAttrSchemaItemSource?), TypeInfoPropertyName = "NullableAgentCustomAttrSchemaItemSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentCustomAttrSchemaItemValueType?), TypeInfoPropertyName = "NullableAgentCustomAttrSchemaItemValueType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentGroupByRefSource?), TypeInfoPropertyName = "NullableAgentGroupByRefSource2")]
@@ -235,6 +238,7 @@ namespace Weave
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentSpanStatsReqBucketByVariant1DiscriminatorType?), TypeInfoPropertyName = "NullableAgentSpanStatsReqBucketByVariant1DiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentSpanStatsResBucketType?), TypeInfoPropertyName = "NullableAgentSpanStatsResBucketType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentSpanValueRefSource?), TypeInfoPropertyName = "NullableAgentSpanValueRefSource2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentSpansQueryReqInsightFilterScope?), TypeInfoPropertyName = "NullableAgentSpansQueryReqInsightFilterScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AgentTraceChatResStatusCode?), TypeInfoPropertyName = "NullableAgentTraceChatResStatusCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.ConvertSpecTo?), TypeInfoPropertyName = "NullableConvertSpecTo2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Weave.AnyOf<string, int?, double?, bool?, global::System.Collections.Generic.Dictionary<string, global::Weave.LiteralOperation>, global::System.Collections.Generic.IList<global::Weave.LiteralOperation>>?), TypeInfoPropertyName = "NullableAnyOfStringInt32DoubleBooleanDictionaryStringLiteralOperationIListLiteralOperation2")]
@@ -418,6 +422,10 @@ namespace Weave
 
                     || typeToConvert == typeof(global::Weave.AgentConversationSpanFeedbackFeedbackType?)
 
+                    || typeToConvert == typeof(global::Weave.AgentConversationTagFilterScope)
+
+                    || typeToConvert == typeof(global::Weave.AgentConversationTagFilterScope?)
+
                     || typeToConvert == typeof(global::Weave.AgentCustomAttrSchemaItemSource)
 
                     || typeToConvert == typeof(global::Weave.AgentCustomAttrSchemaItemSource?)
@@ -497,6 +505,10 @@ namespace Weave
                     || typeToConvert == typeof(global::Weave.AgentSpanValueRefSource)
 
                     || typeToConvert == typeof(global::Weave.AgentSpanValueRefSource?)
+
+                    || typeToConvert == typeof(global::Weave.AgentSpansQueryReqInsightFilterScope)
+
+                    || typeToConvert == typeof(global::Weave.AgentSpansQueryReqInsightFilterScope?)
 
                     || typeToConvert == typeof(global::Weave.AgentTraceChatResStatusCode)
 
@@ -593,6 +605,16 @@ namespace Weave
                 if (typeToConvert == typeof(global::Weave.AgentConversationSpanFeedbackFeedbackType?))
                 {
                     return new global::Weave.JsonConverters.AgentConversationSpanFeedbackFeedbackTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Weave.AgentConversationTagFilterScope))
+                {
+                    return new global::Weave.JsonConverters.AgentConversationTagFilterScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Weave.AgentConversationTagFilterScope?))
+                {
+                    return new global::Weave.JsonConverters.AgentConversationTagFilterScopeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Weave.AgentCustomAttrSchemaItemSource))
@@ -793,6 +815,16 @@ namespace Weave
                 if (typeToConvert == typeof(global::Weave.AgentSpanValueRefSource?))
                 {
                     return new global::Weave.JsonConverters.AgentSpanValueRefSourceNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Weave.AgentSpansQueryReqInsightFilterScope))
+                {
+                    return new global::Weave.JsonConverters.AgentSpansQueryReqInsightFilterScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Weave.AgentSpansQueryReqInsightFilterScope?))
+                {
+                    return new global::Weave.JsonConverters.AgentSpansQueryReqInsightFilterScopeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Weave.AgentTraceChatResStatusCode))

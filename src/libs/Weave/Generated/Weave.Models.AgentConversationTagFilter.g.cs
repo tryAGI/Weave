@@ -4,23 +4,31 @@
 namespace Weave
 {
     /// <summary>
-    /// Filter conversations by live tag assignments.
+    /// Filter by live tag assignments on a conversation or trace.
     /// </summary>
     public sealed partial class AgentConversationTagFilter
     {
         /// <summary>
-        /// Include conversations with a live assignment of any listed tag.
+        /// Match live assignments of any listed tag.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("tag_ids")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::System.Collections.Generic.IList<global::System.Guid> TagIds { get; set; }
 
         /// <summary>
-        /// Drop conversations with a live assignment of any listed tag.<br/>
+        /// Exclude matches instead of including them.<br/>
         /// Default Value: false
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("exclude")]
         public bool? Exclude { get; set; }
+
+        /// <summary>
+        /// Match tags on any trace in the conversation or on the queried trace.<br/>
+        /// Default Value: any_trace_in_conversation
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("scope")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Weave.JsonConverters.AgentConversationTagFilterScopeJsonConverter))]
+        public global::Weave.AgentConversationTagFilterScope? Scope { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -32,21 +40,27 @@ namespace Weave
         /// Initializes a new instance of the <see cref="AgentConversationTagFilter" /> class.
         /// </summary>
         /// <param name="tagIds">
-        /// Include conversations with a live assignment of any listed tag.
+        /// Match live assignments of any listed tag.
         /// </param>
         /// <param name="exclude">
-        /// Drop conversations with a live assignment of any listed tag.<br/>
+        /// Exclude matches instead of including them.<br/>
         /// Default Value: false
+        /// </param>
+        /// <param name="scope">
+        /// Match tags on any trace in the conversation or on the queried trace.<br/>
+        /// Default Value: any_trace_in_conversation
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public AgentConversationTagFilter(
             global::System.Collections.Generic.IList<global::System.Guid> tagIds,
-            bool? exclude)
+            bool? exclude,
+            global::Weave.AgentConversationTagFilterScope? scope)
         {
             this.TagIds = tagIds ?? throw new global::System.ArgumentNullException(nameof(tagIds));
             this.Exclude = exclude;
+            this.Scope = scope;
         }
 
         /// <summary>

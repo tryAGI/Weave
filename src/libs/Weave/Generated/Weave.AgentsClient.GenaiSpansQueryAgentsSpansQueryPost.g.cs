@@ -503,6 +503,10 @@ namespace Weave
         /// <param name="startedBefore"></param>
         /// <param name="signalFilters"></param>
         /// <param name="insightFilters"></param>
+        /// <param name="insightFilterScope">
+        /// Match each Insights filter on any trace in the conversation or all filters on the queried trace. At trace scope, failures match the turns they are attributed to.<br/>
+        /// Default Value: any_trace_in_conversation
+        /// </param>
         /// <param name="tagFilter"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -525,6 +529,7 @@ namespace Weave
             global::System.DateTime? startedBefore = default,
             global::Weave.AgentSignalFilter? signalFilters = default,
             global::System.Collections.Generic.IList<global::Weave.AgentInsightFilter>? insightFilters = default,
+            global::Weave.AgentSpansQueryReqInsightFilterScope? insightFilterScope = default,
             global::Weave.AgentConversationTagFilter? tagFilter = default,
             global::Weave.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -548,6 +553,7 @@ namespace Weave
                 StartedBefore = startedBefore,
                 SignalFilters = signalFilters,
                 InsightFilters = insightFilters,
+                InsightFilterScope = insightFilterScope,
                 TagFilter = tagFilter,
             };
 

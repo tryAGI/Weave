@@ -115,6 +115,14 @@ namespace Weave
         public global::System.Collections.Generic.IList<global::Weave.AgentInsightFilter>? InsightFilters { get; set; }
 
         /// <summary>
+        /// Match each Insights filter on any trace in the conversation or all filters on the queried trace. At trace scope, failures match the turns they are attributed to.<br/>
+        /// Default Value: any_trace_in_conversation
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("insight_filter_scope")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Weave.JsonConverters.AgentSpansQueryReqInsightFilterScopeJsonConverter))]
+        public global::Weave.AgentSpansQueryReqInsightFilterScope? InsightFilterScope { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("tag_filter")]
@@ -158,6 +166,10 @@ namespace Weave
         /// <param name="startedBefore"></param>
         /// <param name="signalFilters"></param>
         /// <param name="insightFilters"></param>
+        /// <param name="insightFilterScope">
+        /// Match each Insights filter on any trace in the conversation or all filters on the queried trace. At trace scope, failures match the turns they are attributed to.<br/>
+        /// Default Value: any_trace_in_conversation
+        /// </param>
         /// <param name="tagFilter"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -180,6 +192,7 @@ namespace Weave
             global::System.DateTime? startedBefore,
             global::Weave.AgentSignalFilter? signalFilters,
             global::System.Collections.Generic.IList<global::Weave.AgentInsightFilter>? insightFilters,
+            global::Weave.AgentSpansQueryReqInsightFilterScope? insightFilterScope,
             global::Weave.AgentConversationTagFilter? tagFilter)
         {
             this.ProjectId = projectId ?? throw new global::System.ArgumentNullException(nameof(projectId));
@@ -199,6 +212,7 @@ namespace Weave
             this.StartedBefore = startedBefore;
             this.SignalFilters = signalFilters;
             this.InsightFilters = insightFilters;
+            this.InsightFilterScope = insightFilterScope;
             this.TagFilter = tagFilter;
         }
 
