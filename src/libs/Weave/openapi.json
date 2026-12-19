@@ -19632,6 +19632,10 @@
             "type": "boolean",
             "title": "Featuretoolcalling"
           },
+          "featureParallelToolCalling": {
+            "type": "boolean",
+            "title": "Featureparalleltoolcalling"
+          },
           "featureLoRA": {
             "type": "boolean",
             "title": "Featurelora"
