@@ -137,6 +137,12 @@ namespace Weave
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("featureParallelToolCalling")]
+        public bool? FeatureParallelToolCalling { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("featureLoRA")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required bool FeatureLoRA { get; set; }
@@ -329,6 +335,7 @@ namespace Weave
         /// <param name="downloadsHuggingFace"></param>
         /// <param name="license"></param>
         /// <param name="openRouterPermaslug"></param>
+        /// <param name="featureParallelToolCalling"></param>
         /// <param name="reasoningSupport"></param>
         /// <param name="reasoningEfforts"></param>
         /// <param name="reasoningArgument"></param>
@@ -373,6 +380,7 @@ namespace Weave
             int downloadsHuggingFace,
             string license,
             string? openRouterPermaslug,
+            bool? featureParallelToolCalling,
             global::Weave.LLMModelDetailsReasoningSupport? reasoningSupport,
             global::System.Collections.Generic.IList<global::Weave.LLMModelDetailsReasoningEffort>? reasoningEfforts,
             string? reasoningArgument,
@@ -397,6 +405,7 @@ namespace Weave
             this.FeatureJsonMode = featureJsonMode;
             this.FeatureStructuredOutput = featureStructuredOutput;
             this.FeatureToolCalling = featureToolCalling;
+            this.FeatureParallelToolCalling = featureParallelToolCalling;
             this.FeatureLoRA = featureLoRA;
             this.FeatureTrainableServerlessRL = featureTrainableServerlessRL;
             this.ReasoningSupport = reasoningSupport;
