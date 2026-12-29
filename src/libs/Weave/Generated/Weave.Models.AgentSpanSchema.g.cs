@@ -284,6 +284,18 @@ namespace Weave
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("user_id")]
+        public string? UserId { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("user_email")]
+        public string? UserEmail { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("tool_name")]
         public string? ToolName { get; set; }
 
@@ -587,6 +599,8 @@ namespace Weave
         /// <param name="reasoningContent"></param>
         /// <param name="conversationId"></param>
         /// <param name="conversationName"></param>
+        /// <param name="userId"></param>
+        /// <param name="userEmail"></param>
         /// <param name="toolName"></param>
         /// <param name="toolType"></param>
         /// <param name="toolCallId"></param>
@@ -674,6 +688,8 @@ namespace Weave
             string? reasoningContent,
             string? conversationId,
             string? conversationName,
+            string? userId,
+            string? userEmail,
             string? toolName,
             string? toolType,
             string? toolCallId,
@@ -746,6 +762,8 @@ namespace Weave
             this.ReasoningContent = reasoningContent;
             this.ConversationId = conversationId;
             this.ConversationName = conversationName;
+            this.UserId = userId;
+            this.UserEmail = userEmail;
             this.ToolName = toolName;
             this.ToolType = toolType;
             this.ToolCallId = toolCallId;
